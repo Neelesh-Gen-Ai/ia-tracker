@@ -1,0 +1,29 @@
+functionsDirectory = "/Users/neelesh.srivastava/ia-tracker/netlify/functions"
+functionsDirectoryOrigin = "config-v1"
+plugins = []
+headers = []
+redirects = []
+
+[build]
+publish = "/Users/neelesh.srivastava/ia-tracker"
+publishOrigin = "config"
+functions = "/Users/neelesh.srivastava/ia-tracker/netlify/functions"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[functions]
+
+[functions."*"]
+node_bundler = "esbuild"
